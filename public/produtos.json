@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Terço artesanal",
+    "tradicao": "Cristianismo",
+    "preco": 35,
+    "imagem": "/images/produtos/terco.jpg"
+  },
+  {
+    "id": 2,
+    "nome": "Incenso de sândalo",
+    "tradicao": "Budismo",
+    "preco": 18,
+    "imagem": "/images/produtos/incenso.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Vela decorativa",
+    "tradicao": "Hinduísmo",
+    "preco": 22,
+    "imagem": "/images/produtos/vela.jpg"
+  }
+]

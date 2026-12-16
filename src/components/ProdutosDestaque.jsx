@@ -8,7 +8,7 @@ function ProdutosDestaque() {
   const [categoria, setCategoria] = useState('Todas')
 
   useEffect(() => {
-    fetch('/produtos.json')
+   fetch('https://raw.githubusercontent.com/mafegothic/SENDA_DADOS/main/produtos.json')
       .then(resposta => {
         if (!resposta.ok) {
           throw new Error('Erro ao buscar produtos')
